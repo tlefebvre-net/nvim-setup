@@ -1,0 +1,5 @@
+# tlefebvre-net/nvim-setup
+lazy-lock.json
+.DS_Store
+.env.local
+*.log
